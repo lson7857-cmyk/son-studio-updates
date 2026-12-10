@@ -2,18 +2,18 @@
   "payload": {
     "app": "SON_STUDIO_AI_PRO",
     "channel": "stable",
-    "version": "0.2.85",
+    "version": "0.2.88",
     "notes": "cap nhat",
-    "released_at": "2026-12-10T16:54:00.689207+00:00",
+    "released_at": "2026-12-10T17:27:06.407733+00:00",
     "packages": [
       {
-        "from_version": "0.2.84",
-        "to_version": "0.2.85",
-        "url": "https://github.com/lson7857-cmyk/son-studio-updates/releases/download/v0.2.85/SON_STUDIO_PATCH_v0.2.84_to_v0.2.85.exe",
-        "sha256": "5d4058bd40c814490501877e99a590df3fd57f1d13f4e67877b8ad5f8c568449",
-        "size": 38569387
+        "from_version": "0.2.85",
+        "to_version": "0.2.88",
+        "url": "https://github.com/lson7857-cmyk/son-studio-updates/releases/download/v0.2.88/SON_STUDIO_PATCH_v0.2.85_to_v0.2.88.exe",
+        "sha256": "3ed1826792c8b8be26c8046a4e31c0bdbee16d995357ccc98dd4b5870ca8df5f",
+        "size": 38574644
       }
     ]
   },
-  "signature": "YL7kLVLuTlMrwMxTK9O8XsUBUDmOLHfVLz/HsIm4otw8MgzIaOqeJ7xTRRXvvSFb3O27IPPzSLvJl/N4xsBnCQ=="
+  "signature": "2miwjUiArK2+MBGhXWGjb2tmls4rcXLn92np3kI6Q8QdC/pQ1vAMXKfy0Og0ei9WQntBXRkhunK+XYFzN2x6Ag=="
 }
